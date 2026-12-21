@@ -1,0 +1,21 @@
+\tablecaption{Separate views of the existing mask-error results (pp), including the complete-input settings excluded from the original aggregate.}
+\label{tab:maskdetail}
+\renewcommand{\arraystretch}{1.00}
+\begin{tabular}{lrrrr}
+\toprule
+Mode & Rate & Original name macro & Equal-scene view & Complete input with mask perturbation\\
+\midrule
+false-negative & 5\% & +0.01556 & +0.01696 & +0.00000\\
+false-negative & 10\% & +0.01755 & +0.01853 & +0.00000\\
+false-negative & 20\% & +0.01104 & +0.01081 & +0.00000\\
+false-positive & 5\% & -0.00615 & -0.00072 & +0.06206\\
+false-positive & 10\% & -0.01912 & -0.00917 & +0.08163\\
+false-positive & 20\% & -0.04300 & -0.02908 & +0.03732\\
+mixed & 5\% & -0.00003 & +0.00664 & +0.06395\\
+mixed & 10\% & -0.01371 & -0.00309 & +0.08952\\
+mixed & 20\% & -0.05086 & -0.03730 & +0.03732\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\textwidth}\footnotesize
+The last column reports OA changes on physically complete inputs when only the supplied mask is perturbed. Table~\ref{tab:clean} measures logit and prediction agreement using the correct complete mask. The 243 settings cross 27 CenterMamba instances with nine mode--rate combinations. The 81 false-negative settings leave the mask unchanged, and 162 use false-positive or mixed perturbations. Marginal OA changes alone cannot identify individual prediction flips.
+\end{minipage}

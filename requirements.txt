@@ -1,0 +1,16 @@
+# Common Python dependencies. Install the appropriate PyTorch wheel for your device.
+# The preserved CUDA environment is specified separately in environment.yml.
+torch==2.1.2
+torchvision==0.16.2
+numpy==1.26.4
+scipy==1.11.4
+scikit-learn==1.4.2
+PyYAML==6.0.2
+spectral==0.23.1
+einops==0.7.0
+timm==0.9.16
+tqdm==4.66.4
+matplotlib==3.8.4
+fvcore==0.1.5.post20221221
+omegaconf==2.3.0
+rich==13.7.1

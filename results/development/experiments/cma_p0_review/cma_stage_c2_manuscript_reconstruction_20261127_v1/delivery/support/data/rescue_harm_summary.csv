@@ -1,0 +1,7 @@
+﻿scene,budget,N,B5_CMA_prediction_disagreements,B5_Harm,CMA_Harm,B5_Rescue,CMA_Rescue
+hanchuan,total_steps,5280,680,329,369,704,744
+hanchuan,missing_exposure,5280,0,369,369,744,744
+honghu,total_steps,2420,239,157,176,263,268
+honghu,missing_exposure,2420,0,176,176,268,268
+salinas,total_steps,1760,64,125,129,142,140
+salinas,missing_exposure,1760,0,129,129,140,140

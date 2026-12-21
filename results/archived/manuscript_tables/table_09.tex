@@ -1,0 +1,18 @@
+
+\centering
+\footnotesize
+\tablecaption{Residual-gate comparison on CenterMamba with D8 conditioning fixed.}
+\label{tab:gate}
+\begin{tabular}{@{}L{66pt}lrrL{42pt}L{47pt}L{49pt}@{}}
+\toprule
+Variant & $g(m)$ & Flip (\%) & Exact clean & Seen $\Delta$ & Unseen $\Delta$ & Held-out (5) $\Delta$\\
+\midrule
+NoGate & $1$ & 23.529 & 0/27 & +6.890 & +5.127 & +3.926\\
+Binary & $\mathbb{I}[q>0]$ & 0.000 & 27/27 & +7.399 & +5.264 & +4.179\\
+Proportional gate & $q$ & 0.000 & 27/27 & +5.091 & -0.196 & +3.235\\
+Full learned & $\mathbb{I}[q>0]q\,\sigma(a_\phi(d_{\mathrm{D8}}))$ & 0.000 & 27/27 & +6.173 & +1.177 & +3.025\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\textwidth}\footnotesize
+Gains are in percentage points. Held-out (5) weights the five held-out conditions equally. All variants use D8 to condition the residual. The proportional gate uses the missing fraction only as the output scale. The 161-parameter gate module is inactive for NoGate, Binary and the proportional gate, giving 2256 effective trainable parameters for each and 2417 for the full learned gate.
+\end{minipage}

@@ -1,0 +1,16 @@
+
+\centering
+\footnotesize
+\tablecaption{CenterMamba descriptor comparison with the same binary availability factor.}
+\label{tab:descriptor}
+\begin{tabular}{lrrrrr}
+\toprule
+Variant & Params & Seen & Unseen & Held-out (5) & Clean checks\\
+\midrule
+D3 + binary & 2176 & +7.589 & +5.393 & +4.291 & 27/27\\
+D8 + binary & 2256 & +7.399 & +5.264 & +4.179 & 27/27\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\columnwidth}\footnotesize
+Gains are in percentage points. Held-out (5) weights the five held-out conditions equally. D8 is the mask-only descriptor, and D8 + binary is the Binary configuration in Table~\ref{tab:gate}.
+\end{minipage}

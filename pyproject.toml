@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69.5.1", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cma-reproducibility-candidate"
+version = "0.1.0"
+description = "Final Binary+D3 CMA and preserved hyperspectral experiment entry points"
+requires-python = ">=3.10,<3.12"
+dynamic = ["dependencies"]
+
+[project.scripts]
+cma = "cma.cli:main"
+
+[tool.setuptools]
+py-modules = ["cma_paths"]
+
+[tool.setuptools.packages.find]
+where = [".", "src"]
+include = ["cma", "cma.*", "lambda_mamba", "lambda_mamba.*"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

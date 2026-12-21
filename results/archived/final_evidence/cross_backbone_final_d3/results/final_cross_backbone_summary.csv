@@ -1,0 +1,4 @@
+backbone,seen_delta_oa_pp,unseen_severity_delta_oa_pp,held_out_families_delta_oa_pp,held_out_positive_scenes,held_out_positive_folds_descriptive,exact_clean_audit
+CenterMamba,7.589271622474747,5.393169159038299,4.2914167718855225,3/3,8/9,27/27
+SpectralFormer,1.0072650331439397,0.7990262323758417,-0.03408104482323239,1/3,4/9,27/27
+SSRN-8,2.41095032354798,2.133784952388468,1.3491852114898988,2/3,5/9,27/27

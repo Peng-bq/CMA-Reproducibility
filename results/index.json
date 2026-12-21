@@ -1,0 +1,272 @@
+[
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/results/final_cross_backbone_summary.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/results/final_cross_backbone_summary.csv",
+    "rows": 3,
+    "excluded_private_path_columns": [],
+    "source_sha256": "4aaef1a7f48e9d43b89510b9ed4a662527e745b82b0e6d1505411ba6634bb887",
+    "candidate_sha256": "4aaef1a7f48e9d43b89510b9ed4a662527e745b82b0e6d1505411ba6634bb887"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/results/final_centermamba_summary.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/results/final_centermamba_summary.csv",
+    "rows": 3,
+    "excluded_private_path_columns": [],
+    "source_sha256": "0cda85ea670b38cd739a1114434cbbdaddd09c83b3c20013d0f3e5aa1050db32",
+    "candidate_sha256": "0cda85ea670b38cd739a1114434cbbdaddd09c83b3c20013d0f3e5aa1050db32"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/results/final_spectralformer_summary.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/results/final_spectralformer_summary.csv",
+    "rows": 3,
+    "excluded_private_path_columns": [],
+    "source_sha256": "2f8b187294a3cfbc7dfbf15dff80dd04644b40776d420350ac7bc444da27366b",
+    "candidate_sha256": "2f8b187294a3cfbc7dfbf15dff80dd04644b40776d420350ac7bc444da27366b"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/results/final_ssrn8_summary.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/results/final_ssrn8_summary.csv",
+    "rows": 3,
+    "excluded_private_path_columns": [],
+    "source_sha256": "a92cf447798b920268effe4a9c7820f53d91175fef828c955dd5bcc9bd600676",
+    "candidate_sha256": "a92cf447798b920268effe4a9c7820f53d91175fef828c955dd5bcc9bd600676"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/results/final_clean_audit.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/results/final_clean_audit.csv",
+    "rows": 81,
+    "excluded_private_path_columns": [],
+    "source_sha256": "ab1a74ecd63d1f4c482326c8e45cb2f1ce21734d1699e83f922c08d596a4c918",
+    "candidate_sha256": "ab1a74ecd63d1f4c482326c8e45cb2f1ce21734d1699e83f922c08d596a4c918"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/spectralformer/results/raw_results.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/spectralformer/results/raw_results.csv",
+    "rows": 297,
+    "excluded_private_path_columns": [],
+    "source_sha256": "7aad35b6131c876728642719bfb4e1f787e5fc2be4d3dded3999d1a21052e212",
+    "candidate_sha256": "7aad35b6131c876728642719bfb4e1f787e5fc2be4d3dded3999d1a21052e212"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/spectralformer/results/clean_audit.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/spectralformer/results/clean_audit.csv",
+    "rows": 27,
+    "excluded_private_path_columns": [],
+    "source_sha256": "b24236ff54529b5d2c688c417ef4c519565679c2a59a8f5b1085e81d565e28cf",
+    "candidate_sha256": "b24236ff54529b5d2c688c417ef4c519565679c2a59a8f5b1085e81d565e28cf"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/ssrn8/results/raw_results.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/ssrn8/results/raw_results.csv",
+    "rows": 297,
+    "excluded_private_path_columns": [],
+    "source_sha256": "ada84e7a0ea5ec709e2f5283b30015fd54c8202bf6b8f7da4eea6a9fea922b5e",
+    "candidate_sha256": "ada84e7a0ea5ec709e2f5283b30015fd54c8202bf6b8f7da4eea6a9fea922b5e"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/ssrn8/results/clean_audit.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/ssrn8/results/clean_audit.csv",
+    "rows": 27,
+    "excluded_private_path_columns": [],
+    "source_sha256": "df5dd75b73ff6a4179b999e1d97b86e6191dac88002fb8ae478beb9fe7189768",
+    "candidate_sha256": "df5dd75b73ff6a4179b999e1d97b86e6191dac88002fb8ae478beb9fe7189768"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/jprs_revision/descriptor_binary_v1/results/descriptor_ablation_summary.csv",
+    "file": "results/archived/final_evidence/jprs_revision/descriptor_binary_v1/results/descriptor_ablation_summary.csv",
+    "rows": 6,
+    "excluded_private_path_columns": [],
+    "source_sha256": "cbccefae56c93d9d9f0b5437b218328a569f36a13d7d06ec743aa8c8a4cf121d",
+    "candidate_sha256": "cbccefae56c93d9d9f0b5437b218328a569f36a13d7d06ec743aa8c8a4cf121d"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/jprs_revision/descriptor_binary_v1/results/descriptor_ablation_scene_level.csv",
+    "file": "results/archived/final_evidence/jprs_revision/descriptor_binary_v1/results/descriptor_ablation_scene_level.csv",
+    "rows": 18,
+    "excluded_private_path_columns": [],
+    "source_sha256": "a4ed94f13f43fdfbbb530f3f7ad013ddc37ad4559e961cbb2385d7f52c9b440d",
+    "candidate_sha256": "a4ed94f13f43fdfbbb530f3f7ad013ddc37ad4559e961cbb2385d7f52c9b440d"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/jprs_revision/descriptor_binary_v1/results/descriptor_ablation_condition_level.csv",
+    "file": "results/archived/final_evidence/jprs_revision/descriptor_binary_v1/results/descriptor_ablation_condition_level.csv",
+    "rows": 66,
+    "excluded_private_path_columns": [],
+    "source_sha256": "0e838dabb00c633b66542e6848f2adfa7137ad1f947a24e8f4b85894c58aaf7a",
+    "candidate_sha256": "0e838dabb00c633b66542e6848f2adfa7137ad1f947a24e8f4b85894c58aaf7a"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/jprs_revision/descriptor_binary_v1/results/descriptor_ablation_clean_audit.csv",
+    "file": "results/archived/final_evidence/jprs_revision/descriptor_binary_v1/results/descriptor_ablation_clean_audit.csv",
+    "rows": 54,
+    "excluded_private_path_columns": [],
+    "source_sha256": "fe4820d23cca89b82aa8ed631eb2a149accaddf29cb6ed361f8f8ef263c69ff7",
+    "candidate_sha256": "fe4820d23cca89b82aa8ed631eb2a149accaddf29cb6ed361f8f8ef263c69ff7"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/jprs_revision/gate_decomposition_v1/evaluation/scene_cluster_summary.csv",
+    "file": "results/archived/final_evidence/jprs_revision/gate_decomposition_v1/evaluation/scene_cluster_summary.csv",
+    "rows": 9,
+    "excluded_private_path_columns": [],
+    "source_sha256": "c50b7ca79db0aeb1594b1f8a3b140023b8dcd8b4cd79f4a2c850da8c4e9a9278",
+    "candidate_sha256": "c50b7ca79db0aeb1594b1f8a3b140023b8dcd8b4cd79f4a2c850da8c4e9a9278"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/jprs_revision/main_comparison_fixed_grid_v1/main_comparison_summary.csv",
+    "file": "results/archived/final_evidence/jprs_revision/main_comparison_fixed_grid_v1/main_comparison_summary.csv",
+    "rows": 18,
+    "excluded_private_path_columns": [],
+    "source_sha256": "59b371ca0b5a8bd97f921ddd4973630805ed4b2432221457205d2a71efec3426",
+    "candidate_sha256": "59b371ca0b5a8bd97f921ddd4973630805ed4b2432221457205d2a71efec3426"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/jprs_revision/main_comparison_fixed_grid_v1/main_comparison_metrics_raw.csv",
+    "file": "results/archived/final_evidence/jprs_revision/main_comparison_fixed_grid_v1/main_comparison_metrics_raw.csv",
+    "rows": 7533,
+    "excluded_private_path_columns": [],
+    "source_sha256": "441632c1f4c6a41fc96998ca0941e8287c208db91d82eba6ce41e93fd94f3cfb",
+    "candidate_sha256": "441632c1f4c6a41fc96998ca0941e8287c208db91d82eba6ce41e93fd94f3cfb"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/jprs_revision/main_comparison_fixed_grid_v1/main_comparison_clean_audit.csv",
+    "file": "results/archived/final_evidence/jprs_revision/main_comparison_fixed_grid_v1/main_comparison_clean_audit.csv",
+    "rows": 243,
+    "excluded_private_path_columns": [],
+    "source_sha256": "3986e0eac41192a7b77b644f1f4287a7066727d527268018e7d891e230afa149",
+    "candidate_sha256": "3986e0eac41192a7b77b644f1f4287a7066727d527268018e7d891e230afa149"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/centermamba_mask_error/final_mask_error_sensitivity.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/centermamba_mask_error/final_mask_error_sensitivity.csv",
+    "rows": 130,
+    "excluded_private_path_columns": [],
+    "source_sha256": "173c1831d228f1a2604257ab79a81582f5539df8665a6d58a488471d6391f1b2",
+    "candidate_sha256": "173c1831d228f1a2604257ab79a81582f5539df8665a6d58a488471d6391f1b2"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "final_evidence/cross_backbone_final_d3/centermamba_mask_error/final_mask_error_condition_level.csv",
+    "file": "results/archived/final_evidence/cross_backbone_final_d3/centermamba_mask_error/final_mask_error_condition_level.csv",
+    "rows": 3240,
+    "excluded_private_path_columns": [],
+    "source_sha256": "ef1000226ec85f5090e5315cf107ca3b6e39a8ecc99a8fb0ce0ae0f85905e0b1",
+    "candidate_sha256": "ef1000226ec85f5090e5315cf107ca3b6e39a8ecc99a8fb0ce0ae0f85905e0b1"
+  },
+  {
+    "category": "development",
+    "source_relative_path": "experiments/cma_d3_new_paired_ablation/versioned_runs/npv1-20261129-9eee0b08/condition_metrics.csv",
+    "file": "results/development/experiments/cma_d3_new_paired_ablation/versioned_runs/npv1-20261129-9eee0b08/condition_metrics.csv",
+    "rows": 24,
+    "excluded_private_path_columns": [],
+    "source_sha256": "fd4bfa36838d394c8b1553629f54085cab33b74a1ef6e9d528cf33c824300a40",
+    "candidate_sha256": "fd4bfa36838d394c8b1553629f54085cab33b74a1ef6e9d528cf33c824300a40"
+  },
+  {
+    "category": "development",
+    "source_relative_path": "experiments/cma_d3_new_paired_ablation/versioned_runs/npv1-20261129-9eee0b08/group_metrics.csv",
+    "file": "results/development/experiments/cma_d3_new_paired_ablation/versioned_runs/npv1-20261129-9eee0b08/group_metrics.csv",
+    "rows": 15,
+    "excluded_private_path_columns": [],
+    "source_sha256": "a091af78daa81834aae0177ef18a55a22ae613168d471945557aa5788459f7aa",
+    "candidate_sha256": "a091af78daa81834aae0177ef18a55a22ae613168d471945557aa5788459f7aa"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/fold_group_differences.csv",
+    "file": "results/archived/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/fold_group_differences.csv",
+    "rows": 108,
+    "excluded_private_path_columns": [],
+    "source_sha256": "7a4825a84a97b25b819bcd8edaca110d345d0860f73b17d8f9800e442cc88992",
+    "candidate_sha256": "7a4825a84a97b25b819bcd8edaca110d345d0860f73b17d8f9800e442cc88992"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/scene_fold_statistics.csv",
+    "file": "results/archived/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/scene_fold_statistics.csv",
+    "rows": 36,
+    "excluded_private_path_columns": [],
+    "source_sha256": "ef4013269473e9e51d27f60c9c6aa87f2b28bcef8e848d61e94e921f44facf45",
+    "candidate_sha256": "ef4013269473e9e51d27f60c9c6aa87f2b28bcef8e848d61e94e921f44facf45"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/descriptive_statistics.csv",
+    "file": "results/archived/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/descriptive_statistics.csv",
+    "rows": 12,
+    "excluded_private_path_columns": [],
+    "source_sha256": "5467b0a439839e92a83cbf19db656ef8b1273792247197983506e3cf6be5cbe4",
+    "candidate_sha256": "5467b0a439839e92a83cbf19db656ef8b1273792247197983506e3cf6be5cbe4"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/table_vii_reconciliation.csv",
+    "file": "results/archived/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/table_vii_reconciliation.csv",
+    "rows": 9,
+    "excluded_private_path_columns": [],
+    "source_sha256": "6afe7f5592f1cba2d2486b805717c6e381e1a7140b130108316af8284720ecd5",
+    "candidate_sha256": "6afe7f5592f1cba2d2486b805717c6e381e1a7140b130108316af8284720ecd5"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/mask_condition_support_verification.csv",
+    "file": "results/archived/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/mask_condition_support_verification.csv",
+    "rows": 13,
+    "excluded_private_path_columns": [],
+    "source_sha256": "daf8c8081f84cba945ee7f117a79e45cc3ef3f6e81cf6334d5c211c91e5418ea",
+    "candidate_sha256": "daf8c8081f84cba945ee7f117a79e45cc3ef3f6e81cf6334d5c211c91e5418ea"
+  },
+  {
+    "category": "archived",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/archived_complete_input_wrong_mask.csv",
+    "file": "results/archived/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/archived_complete_input_wrong_mask.csv",
+    "rows": 9,
+    "excluded_private_path_columns": [],
+    "source_sha256": "e0217672158de0aad05d47f649483ad682322b0fc84270c01d299cb22a5e17ae",
+    "candidate_sha256": "e0217672158de0aad05d47f649483ad682322b0fc84270c01d299cb22a5e17ae"
+  },
+  {
+    "category": "development",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/development_summary.csv",
+    "file": "results/development/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/development_summary.csv",
+    "rows": 140,
+    "excluded_private_path_columns": [],
+    "source_sha256": "7ea7159213fe74e74eb33fe911e41830fe409fbb7d992965755dffd650374da4",
+    "candidate_sha256": "7ea7159213fe74e74eb33fe911e41830fe409fbb7d992965755dffd650374da4"
+  },
+  {
+    "category": "development",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/development_clean_summary.csv",
+    "file": "results/development/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/development_clean_summary.csv",
+    "rows": 28,
+    "excluded_private_path_columns": [],
+    "source_sha256": "78e7335e8aa488158a7da5cb53c34d43240824217df87fba8d7b9cb4e04345d5",
+    "candidate_sha256": "78e7335e8aa488158a7da5cb53c34d43240824217df87fba8d7b9cb4e04345d5"
+  },
+  {
+    "category": "development",
+    "source_relative_path": "experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/rescue_harm_summary.csv",
+    "file": "results/development/experiments/cma_p0_review/cma_stage_c2_manuscript_reconstruction_20261127_v1/delivery/support/data/rescue_harm_summary.csv",
+    "rows": 6,
+    "excluded_private_path_columns": [],
+    "source_sha256": "02468bcbd6cb53908ed738d8fafabec707192301dd44bef47814c6fe19d0153a",
+    "candidate_sha256": "02468bcbd6cb53908ed738d8fafabec707192301dd44bef47814c6fe19d0153a"
+  }
+]

@@ -1,0 +1,31 @@
+name: cma-reproducibility
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu118
+      - setuptools==69.5.1
+      - wheel==0.43.0
+      - numpy==1.26.4
+      - torch==2.1.2+cu118
+      - torchvision==0.16.2+cu118
+      - einops==0.7.0
+      - timm==0.9.16
+      - scipy==1.11.4
+      - scikit-learn==1.4.2
+      - pandas==2.2.2
+      - PyYAML==6.0.2
+      - h5py==3.10.0
+      - matplotlib==3.8.4
+      - seaborn==0.13.2
+      - tqdm==4.66.4
+      - pytest==8.2.2
+      - ninja==1.11.1.1
+      - packaging==24.2
+      - fvcore==0.1.5.post20221221
+      - tensorboard==2.16.2
+      - spectral==0.23.1
+      - omegaconf==2.3.0
+      - rich==13.7.1

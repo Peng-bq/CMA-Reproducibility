@@ -1,0 +1,63 @@
+{
+  "category": "Newly executed smoke-test results",
+  "protocol": "SYNTHETIC_ENGINEERING_SMOKE_V1",
+  "status": "PASS",
+  "python": "3.11.9",
+  "torch": "2.1.2+cpu",
+  "numpy": "1.26.4",
+  "device": "cpu",
+  "formal_experiments_executed": false,
+  "cases": {
+    "CenterMamba_final_class_synthetic_backbone": {
+      "status": "PASS",
+      "trainable_parameters": 2176,
+      "logit_shape": [
+        2,
+        4
+      ],
+      "clean_adapter_executed_rows": 2,
+      "clean_exact_equal": true
+    },
+    "cross_final_F64_synthetic_backbone": {
+      "status": "PASS",
+      "trainable_parameters": 2176,
+      "logit_shape": [
+        2,
+        4
+      ],
+      "clean_adapter_executed_rows": 2,
+      "clean_exact_equal": true
+    },
+    "cross_final_F24_synthetic_backbone": {
+      "status": "PASS",
+      "trainable_parameters": 856,
+      "logit_shape": [
+        2,
+        4
+      ],
+      "clean_adapter_executed_rows": 2,
+      "clean_exact_equal": true
+    },
+    "cross_final_real_SSRN_synthetic_input": {
+      "status": "PASS",
+      "trainable_parameters": 856,
+      "logit_shape": [
+        2,
+        4
+      ],
+      "clean_adapter_executed_rows": 2,
+      "clean_exact_equal": true
+    },
+    "train_center_normalization_patch_fixed_grid_mask": {
+      "status": "PASS",
+      "patch_shape": [
+        32,
+        3,
+        3
+      ],
+      "deterministic_repeat": true,
+      "normalized_missing_values_zero": true
+    }
+  },
+  "full_CenterMamba_and_SpectralFormer_backbones": "NOT_RUN: external implementations not bundled; final adapter classes were exercised with synthetic backbones."
+}

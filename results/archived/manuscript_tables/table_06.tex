@@ -1,0 +1,23 @@
+
+\centering
+\footnotesize
+\tablecaption{Paired recovery relative to each same-input frozen classifier. Held-out (5) averages five conditions equally.}
+\label{tab:backbones}
+\begin{tabular}{@{}L{65pt}L{60pt}L{65pt}L{67pt}L{58pt}rr@{}}
+\toprule
+Backbone & Group & B0 OA/AA (\%) & CMA OA/AA (\%) & $\Delta$OA/AA (pp) & B0 $\kappa$ & CMA $\kappa$\\
+\midrule
+CenterMamba & Seen & 42.15 & 49.74 & +7.589 & 0.387 & 0.467\\
+CenterMamba & Unseen & 41.76 & 47.15 & +5.393 & 0.383 & 0.440\\
+CenterMamba & Held-out (5) & 38.73 & 43.02 & +4.291 & 0.351 & 0.396\\
+SpectralFormer & Seen & 34.56 & 35.57 & +1.007 & 0.307 & 0.317\\
+SpectralFormer & Unseen & 33.98 & 34.78 & +0.799 & 0.300 & 0.309\\
+SpectralFormer & Held-out (5) & 34.87 & 34.84 & -0.034 & 0.310 & 0.310\\
+SSRN-8 & Seen & 31.03 & 33.44 & +2.411 & 0.270 & 0.295\\
+SSRN-8 & Unseen & 33.01 & 35.14 & +2.134 & 0.291 & 0.313\\
+SSRN-8 & Held-out (5) & 38.82 & 40.17 & +1.349 & 0.352 & 0.367\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\textwidth}\footnotesize
+Values are equally averaged across scenes after averaging within folds. OA and AA coincide with balanced per-class evaluation. $\kappa$ is unitless. Held-out (5) gives each condition equal weight and the three edge conditions a combined weight of $3/5$. Table~\ref{tab:ranges} also reports Held-out (3 families).
+\end{minipage}

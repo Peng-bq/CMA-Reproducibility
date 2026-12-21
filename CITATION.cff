@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, cite the associated CMA manuscript; publication details will be updated by the authors."
+type: software
+title: "CMA: Parameter-Efficient Function-Preserving Adaptation of Frozen Hyperspectral Classifiers under Missing Spectral Observations"
+version: "0.1.0-candidate"
+date-released: "2026-12-11"
+authors:
+  - family-names: Peng
+    given-names: Binqing
+  - family-names: Liang
+    given-names: Kang
+  - family-names: Chen
+    given-names: Xinyue
+  - family-names: Shen
+    given-names: Fang
+  - family-names: Hou
+    given-names: Zhenyuan
+  - family-names: Zhang
+    given-names: Tao
+abstract: "A local reproducibility candidate for the final Binary+D3 CMA method and separate archived hyperspectral experiment protocols."

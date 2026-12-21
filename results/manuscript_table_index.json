@@ -1,0 +1,182 @@
+[
+  {
+    "paper_table": 1,
+    "file": "results/archived/manuscript_tables/table_01.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "b48a80d20fb4aa363a72bb69921b89f589956e81204516d3849de2312439e564",
+    "labels": [
+      "tab:related"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 2,
+    "file": "results/archived/manuscript_tables/table_02.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "fe057f374828a0a29ff4e8aed09e399ca319e17471147c1ff1e228b1bf084a6d",
+    "labels": [
+      "tab:data"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 3,
+    "file": "results/archived/manuscript_tables/table_03.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "d753f7648c378dfbe73a6910c17f5cae33ccf7198256f987e3f7b25809a1a6be",
+    "labels": [
+      "tab:opt"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 4,
+    "file": "results/archived/manuscript_tables/table_04.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "a87e6f7bf8ff37b362ae402328e674d173283fd5d9827853e1d7411220e89465",
+    "labels": [
+      "tab:clean"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 5,
+    "file": "results/archived/manuscript_tables/table_05.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "e32fb306e9218057b4f1d5438d440c606acfd34923818f6b02b337d2a1ccb8f5",
+    "labels": [
+      "tab:broad"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 6,
+    "file": "results/archived/manuscript_tables/table_06.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "9a79b0111fe80b0dab5b6a0f2303f810b04fa14784b24e4d4df2d06e227805a3",
+    "labels": [
+      "tab:backbones"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 7,
+    "file": "results/archived/manuscript_tables/table_07.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "87ba9a3c69c62e63ed9c06e9a3ffab7fb2e8dd14c670677af00ce78980e74ea7",
+    "labels": [
+      "tab:folds"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 8,
+    "file": "results/archived/manuscript_tables/table_08.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "c342991ae4cf0fa9c421da9e1c20777b9107173f2f5254f5756f4ce78ed48593",
+    "labels": [
+      "tab:ranges"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 9,
+    "file": "results/archived/manuscript_tables/table_09.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "2b7580feace791be6585b850a125ebc70ac4a4df83b87800381c033f7e101834",
+    "labels": [
+      "tab:gate"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 10,
+    "file": "results/archived/manuscript_tables/table_10.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "cd59880d8e56d9e0a28cf7ffe2474fe9f65cdf673d317c3f826096ec6e288327",
+    "labels": [
+      "tab:descriptor"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 11,
+    "file": "results/archived/manuscript_tables/table_11.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "68f24c85eff557bb4590e73a3d8688f78125f591257d282cb0ffc67645c346bb",
+    "labels": [
+      "tab:maskerror"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 12,
+    "file": "results/archived/manuscript_tables/table_12.tex",
+    "category": "archived",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "d106e02075daf3d26938426962db309f2ac2ecf4c77546ab3c9b6a11a02e7d3d",
+    "labels": [
+      "tab:maskdetail"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 13,
+    "file": "results/development/manuscript_tables/table_13.tex",
+    "category": "development",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "61db5b8c9f7dcbbdcda8ddd0e48e811d5a187bbf376a29bf72b7dd1f9b84217d",
+    "labels": [
+      "tab:descriptor_dev_groups"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 14,
+    "file": "results/development/manuscript_tables/table_14.tex",
+    "category": "development",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "e26db7c17afd8be5ed4e769b09bc684531037e465dda3c993f7d672b6780a56c",
+    "labels": [
+      "tab:descriptor_dev_conditions"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  },
+  {
+    "paper_table": 15,
+    "file": "results/development/manuscript_tables/table_15.tex",
+    "category": "development",
+    "source": "C019",
+    "source_sha256": "b85bf9f3037d0d23e12b4cd7b44eb82c56d31e6c0c8db22632e616aba1c90606",
+    "source_content_sha256": "51ad6ec6e69fad200c8132ec5fc3588135c59ed9e0c00bb2782a6f2f2a154eed",
+    "labels": [
+      "tab:explicit_routing"
+    ],
+    "provenance": "Existing manuscript table transcription; no recomputation or new experiment."
+  }
+]

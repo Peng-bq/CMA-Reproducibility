@@ -1,0 +1,50 @@
+
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.02}
+\tablecaption{Paired fold-level OA changes (pp), means and sample SD, after averaging masks and initialization seeds.}\label{tab:folds}
+\begin{tabular}{@{}lllrrrrrr@{}}
+\toprule
+Backbone & Scene & Group & Fold 1 & Fold 2 & Fold 3 & Mean & Sample SD & Negative\\
+\midrule
+CM & hanchuan & S & +6.340 & -0.834 & +7.831 & +4.446 & 4.633 & 1\\
+CM & hanchuan & U & +5.678 & -0.965 & +5.496 & +3.403 & 3.784 & 1\\
+CM & hanchuan & H5 & -1.984 & +0.412 & +8.512 & +2.313 & 5.501 & 1\\
+CM & hanchuan & HF & -1.515 & -0.487 & +9.093 & +2.364 & 5.850 & 2\\
+CM & honghu & S & +6.514 & +7.337 & +10.009 & +7.953 & 1.828 & 0\\
+CM & honghu & U & +4.256 & +5.019 & +6.695 & +5.323 & 1.248 & 0\\
+CM & honghu & H5 & +2.430 & +3.121 & +3.520 & +3.024 & 0.552 & 0\\
+CM & honghu & HF & +1.194 & +2.127 & +2.854 & +2.058 & 0.832 & 0\\
+CM & salinas & S & +5.999 & +13.251 & +11.856 & +10.369 & 3.848 & 0\\
+CM & salinas & U & +3.285 & +9.497 & +9.577 & +7.453 & 3.610 & 0\\
+CM & salinas & H5 & +4.438 & +6.600 & +11.572 & +7.537 & 3.658 & 0\\
+CM & salinas & HF & +2.558 & +5.511 & +9.342 & +5.804 & 3.402 & 0\\
+SF & hanchuan & S & +1.359 & +4.232 & -0.700 & +1.630 & 2.477 & 1\\
+SF & hanchuan & U & +1.103 & +1.310 & +1.103 & +1.172 & 0.120 & 0\\
+SF & hanchuan & H5 & +1.042 & +1.336 & -0.386 & +0.664 & 0.921 & 1\\
+SF & hanchuan & HF & +0.702 & +0.261 & -0.878 & +0.028 & 0.815 & 1\\
+SF & honghu & S & +0.358 & -0.311 & +0.616 & +0.221 & 0.478 & 1\\
+SF & honghu & U & +0.004 & -0.401 & +0.355 & -0.014 & 0.378 & 1\\
+SF & honghu & H5 & -0.202 & -0.516 & +0.156 & -0.187 & 0.336 & 2\\
+SF & honghu & HF & -0.398 & -0.731 & +0.080 & -0.350 & 0.408 & 2\\
+SF & salinas & S & +0.688 & +1.571 & +1.253 & +1.171 & 0.447 & 0\\
+SF & salinas & U & +0.570 & +1.518 & +1.630 & +1.239 & 0.582 & 0\\
+SF & salinas & H5 & -0.786 & +0.768 & -1.719 & -0.579 & 1.256 & 2\\
+SF & salinas & HF & -0.408 & +0.861 & -0.656 & -0.068 & 0.814 & 2\\
+SSRN & hanchuan & S & +1.034 & +0.570 & +1.567 & +1.057 & 0.499 & 0\\
+SSRN & hanchuan & U & +1.162 & +0.336 & +1.440 & +0.979 & 0.575 & 0\\
+SSRN & hanchuan & H5 & +2.059 & -0.176 & -0.339 & +0.515 & 1.340 & 2\\
+SSRN & hanchuan & HF & +1.383 & +0.456 & -0.810 & +0.343 & 1.101 & 1\\
+SSRN & honghu & S & +1.246 & +1.210 & +0.781 & +1.079 & 0.259 & 0\\
+SSRN & honghu & U & +1.363 & +1.289 & +1.113 & +1.255 & 0.128 & 0\\
+SSRN & honghu & H5 & -1.513 & +1.514 & -1.001 & -0.333 & 1.620 & 2\\
+SSRN & honghu & HF & -1.581 & +2.104 & -0.109 & +0.138 & 1.855 & 2\\
+SSRN & salinas & S & +6.075 & +4.578 & +4.639 & +5.097 & 0.847 & 0\\
+SSRN & salinas & U & +4.954 & +3.536 & +4.012 & +4.167 & 0.722 & 0\\
+SSRN & salinas & H5 & +5.467 & +2.560 & +3.571 & +3.866 & 1.476 & 0\\
+SSRN & salinas & HF & +5.623 & +2.694 & +3.827 & +4.048 & 1.477 & 0\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\footnotesize
+S = Seen, U = Unseen severity, H5 = Held-out (5), HF = Held-out (3 families). Negative counts are out of three dependent folds, not independent failure probabilities.
+\end{minipage}

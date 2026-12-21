@@ -1,0 +1,23 @@
+
+\centering
+\footnotesize
+\tablecaption{Complete-input preservation and missing-band recovery on CenterMamba.}
+\label{tab:broad}
+\begin{tabular}{@{}L{108pt}L{86pt}R{42pt}R{38pt}L{42pt}R{42pt}R{45pt}@{}}
+\toprule
+Method & Adaptation type & Clean OA (\%) & Flip (\%) & Exact clean & Seen $\Delta$OA & Unseen $\Delta$OA\\
+\midrule
+Frozen reference (B0) & None & 57.43 & 0.00 & Reference & 0.00 & 0.00\\
+Linear interpolation & Input repair & 57.43 & 0.00 & Identity$^a$ & -2.16 & -1.22\\
+Nearest-neighbor interpolation & Input repair & 57.43 & 0.00 & Identity$^a$ & -2.33 & -1.19\\
+HIIL + CenterMamba & Fixed input transform & 53.47 & 39.03 & No$^b$ & -11.66 & -15.01\\
+Full mixed fine-tuning (B1) & Full-model tuning & 52.83 & 35.82 & 0/27 & +6.42 & +5.33\\
+Classifier-only tuning & Final-layer tuning & 59.47 & 23.20 & 0/27 & +6.58 & +5.22\\
+Ordinary conditional adapter & D8 + sigmoid & 59.15 & 17.74 & 0/27 & +7.11 & +5.34\\
+Soft-preservation adapter & D8 + sigmoid + clean KL & 57.71 & 1.42 & 0/27 & +7.31 & +4.69\\
+Binary+D3 CMA & Availability-gated adapter & 57.43 & 0.00 & 27/27 & +7.589 & +5.393\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\textwidth}\footnotesize
+Gains are percentage points. Clean OA comes from the archived evaluations. The ordinary and clean-KL D8 controls each have a 2256-parameter residual and a 161-parameter sigmoid gate. CMA has a 2176-parameter D3 residual and a parameter-free binary factor. $^a$ Interpolation is the identity on complete inputs by definition. $^b$ HIIL uses a separately trained classifier.
+\end{minipage}

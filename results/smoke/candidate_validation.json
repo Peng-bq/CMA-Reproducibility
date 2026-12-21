@@ -1,0 +1,16 @@
+{
+  "category": "Newly executed smoke-test results",
+  "scope": "Packaging/configuration/provenance only",
+  "status": "PASS",
+  "checks": {
+    "python_syntax_files": 71,
+    "parsed_configuration_files": 15,
+    "source_mapping_hash_checks": 158,
+    "unchanged_scientific_objects": 8,
+    "existing_CSV_archives": 30,
+    "manuscript_table_records": 15,
+    "candidate_asset_boundary": "checked no bundled data/weights/extensions/private access locators"
+  },
+  "failures": [],
+  "formal_model_execution": false
+}

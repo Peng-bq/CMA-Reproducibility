@@ -1,0 +1,14 @@
+﻿condition,actual_scenes,actual_scene_fold_units,actual_model_units,summary_declared_spatial_folds
+both_edges,3,9,27,9
+clean,3,9,27,9
+contiguous_drop_10,3,9,27,9
+contiguous_drop_20,3,9,27,9
+contiguous_drop_30,3,9,27,9
+five_block_dropout,3,9,27,9
+long_edge,3,9,27,9
+o2a_755_770_plus_h2o_930_970,2,6,18,9
+random_drop_10,3,9,27,9
+random_drop_30,3,9,27,9
+random_drop_50,3,9,27,9
+retained_channels_adjacent_to_standard_aviris_absorption_gaps,1,3,9,9
+short_edge,3,9,27,9

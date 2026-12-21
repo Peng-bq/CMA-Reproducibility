@@ -1,0 +1,14 @@
+\tablecaption{Complete-input numerical agreement between CMA and its frozen reference within each paired evaluation.}
+\label{tab:clean}
+\begin{tabular}{@{}L{61pt}rL{65pt}L{40pt}L{42pt}L{37pt}L{54pt}@{}}
+\toprule
+Backbone & Units & Model/sample occurrences & Max $|\Delta\ell|$ & Mean $|\Delta\ell|$ & Top-1 changes & B0/CMA OA (\%)\\
+\midrule
+CenterMamba & 27 & 124416 & 0 & 0 & 0 & 57.43 / 57.43\\
+SpectralFormer & 27 & 124416 & 0 & 0 & 0 & 37.80 / 37.80\\
+SSRN-8 & 27 & 124416 & 0 & 0 & 0 & 58.83 / 58.83\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\textwidth}\footnotesize
+All checks use a correctly declared complete input. The 373248 model/sample occurrences include repeats across folds and model instances.
+\end{minipage}

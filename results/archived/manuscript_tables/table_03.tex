@@ -1,0 +1,23 @@
+
+\centering
+\footnotesize
+\tablecaption{Shared training settings for the fitted comparisons.}
+\label{tab:opt}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{82pt}L{103pt}lccrrl@{}}
+\toprule
+Method & Trainable part & Optimizer & LR & WD & Batch size & Updates & Mixture\\
+\midrule
+CenterMamba B1 & Full model & AdamW & $10^{-3}$ & $10^{-4}$ & 16 & 4,800 & 85/7.5/7.5\\
+Classifier-only & Final classifier & AdamW & $10^{-3}$ & $10^{-4}$ & 16 & 4,800 & 85/7.5/7.5\\
+Ordinary adapter & D8 residual + sigmoid & AdamW & $10^{-3}$ & $10^{-4}$ & 16 & 4,800 & 85/7.5/7.5\\
+Soft-preservation & D8 residual + sigmoid & AdamW & $10^{-3}$ & $10^{-4}$ & 16 & 4,800 & 85/7.5/7.5\\
+HIIL + CenterMamba & Legacy CM + fixed HIIL & AdamW & $10^{-3}$ & $10^{-4}$ & 16 & 4,800 & 85/7.5/7.5\\
+CenterMamba CMA & 2176-parameter adapter & AdamW & $10^{-3}$ & $10^{-4}$ & 16 & 4,800 & 85/7.5/7.5\\
+SpectralFormer CMA & 2176-parameter adapter & AdamW & $10^{-3}$ & $10^{-4}$ & 16 & 4,800 & 85/7.5/7.5\\
+SSRN-8 CMA & 856-parameter adapter & AdamW & $10^{-3}$ & $10^{-4}$ & 16 & 4,800 & 85/7.5/7.5\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\textwidth}\footnotesize
+LR is the learning rate and WD is weight decay. The mixture is clean/Random-30/Contiguous-20 (percent). Update counts follow the reported training settings. The 27 archived CenterMamba CMA logs record update 4,800. Each D8 residual with sigmoid scaling has 2417 trainable parameters (2256 residual + 161 gate).
+\end{minipage}

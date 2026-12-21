@@ -1,0 +1,25 @@
+
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.06}
+\newlength{\CMArelatedwidth}
+\setlength{\CMArelatedwidth}{\dimexpr\textwidth-12\tabcolsep\relax}
+\tablecaption{Technical positioning by adaptation design and protocol.}\label{tab:related}
+\begin{tabular}{@{}L{.125\CMArelatedwidth}L{.120\CMArelatedwidth}L{.140\CMArelatedwidth}L{.130\CMArelatedwidth}L{.165\CMArelatedwidth}L{.160\CMArelatedwidth}L{.160\CMArelatedwidth}@{}}
+\toprule
+Method & Adaptation site & Mask source or representation & Feature conditioning & Fitted components & Complete-input behavior & Supervision and timing\\
+\midrule
+HIIL \cite{fasnacht2020} & Spectral input & Valid support in Haar intervals & Observed spectra in fixed transform & Classifier in our comparator & Not specified & Supervised fit in our comparator\\
+Bottleneck adapters \cite{houlsby2019} & Intermediate layers & Not specified & Layer activations & Adapters, task LayerNorm and task head & Not specified & Offline supervised transfer\\
+Side-tuning \cite{zhang2020} & Feature fusion & Not specified & Frozen base and side features & Side branch with frozen base & Not specified & Offline task adaptation\\
+LoRA \cite{hu2022} & Low-rank weight updates & Not specified & Layer inputs & Low-rank factors with pretrained weights frozen & Not specified & Offline task adaptation\\
+Learning without Forgetting \cite{li2018} & Model and task outputs & Not specified & Reference predictions as targets & Shared parameters and task heads & Output agreement encouraged by loss & Offline supervised fit with teacher targets\\
+Spec-Canon \cite{specanon2026} & Spectral input correction & Constant-output band detection & Not specified & Training-fitted preprocessing, fixed downstream classifier & Sufficient identity condition under thresholded gating & Label-free test-time correction\\
+HyperTTA \cite{hypertta2025} & LayerNorm & Not specified & Confidence filters target updates & LayerNorm affine parameters & Not specified & Unlabeled target entropy fit at test time\\
+CMA & Frozen head input & D3 from supplied binary mask & D3 and observed patch feature & Residual only & Binary factor suppresses residual under stated conditions & Offline supervised fit, fixed at test time\\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}\begin{minipage}{\linewidth}\footnotesize
+Among the published methods listed, HIIL is evaluated through a separately fitted comparator in Table~\ref{tab:broad}. The remaining literature entries provide technical context. The clean-KL experiment uses output matching in a D8 adapter. The Spec-Canon and HyperTTA entries draw on the publisher's abstract and the preprint, respectively. \emph{Not specified} marks properties unestablished in the cited source.
+\end{minipage}
