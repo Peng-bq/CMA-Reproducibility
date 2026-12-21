@@ -1,0 +1,28 @@
+experiment: centermamba_honghu_spatial_development
+scope: validation_only_buffered_spatial_convergence
+dataset_config: configs/dataset/whu_hi_honghu.yaml
+patch_size: 11
+split:
+  protocol: buffered_spatial_fixed_count_v1
+  train_per_class: 20
+  val_per_class: 10
+  test_per_class: 256
+  chebyshev_buffer: 10
+  max_attempts: 64
+train:
+  batch_size: 16
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  num_workers: 3
+training_augmentations:
+  - {name: random_drop_30, type: random_drop, severity: 0.30}
+  - {name: contiguous_drop_20, type: contiguous_drop, severity: 0.20}
+evaluation:
+  corruptions:
+    - {name: random_drop_30, type: random_drop, severity: 0.30, split: seen}
+    - {name: contiguous_drop_20, type: contiguous_drop, severity: 0.20, split: seen}
+    - {name: random_drop_10, type: random_drop, severity: 0.10, split: unseen}
+    - {name: random_drop_50, type: random_drop, severity: 0.50, split: unseen}
+    - {name: contiguous_drop_10, type: contiguous_drop, severity: 0.10, split: unseen}
+    - {name: contiguous_drop_30, type: contiguous_drop, severity: 0.30, split: unseen}
+output_root: runs

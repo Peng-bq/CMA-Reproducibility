@@ -1,0 +1,9 @@
+name: whu_hi_hanchuan
+scene_id: HanChuan
+sensor_id: Headwall Nano-Hyperspec
+directory: data/raw/whu_hi/HanChuan
+cube_file: WHU-Hi-HanChuan
+cube_header: WHU-Hi-HanChuan.hdr
+label_file: WHU-Hi-HanChuan_gt
+label_header: WHU-Hi-HanChuan_gt.hdr
+num_classes: 16

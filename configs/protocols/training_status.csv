@@ -1,0 +1,4 @@
+backbone,manuscript_reported_updates,manuscript_reported_lr,current_linked_updates,current_linked_lr,historical_actual_updates,batch,weight_decay,scope
+CenterMamba,4800,0.001,4800,0.001,4800_supported_by_archived_progress,16,0.0001,final_Binary_D3
+SpectralFormer,4800,0.001,400,0.001,NOT_VERIFIED,16,0.0001,final_Binary_D3
+SSRN-8,4800,0.001,400,0.003,NOT_VERIFIED,16,0.0001,final_Binary_D3

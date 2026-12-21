@@ -1,0 +1,26 @@
+experiment: centermamba_salinas_fixedgrid_diagnostic
+scope: three_seed_cross_sensor_fixed_grid_clean_robustness_screen
+dataset_config: configs/dataset/salinas_aviris.yaml
+patch_size: 11
+split:
+  protocol: fixed_count_20_train_10_val_256_reserved_test_per_class
+  train_per_class: 20
+  val_per_class: 10
+  test_per_class: 256
+train:
+  batch_size: 16
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  num_workers: 3
+training_augmentations:
+  - {name: random_drop_30, type: random_drop, severity: 0.30}
+  - {name: contiguous_drop_20, type: contiguous_drop, severity: 0.20}
+evaluation:
+  corruptions:
+    - {name: random_drop_30, type: random_drop, severity: 0.30, split: seen}
+    - {name: contiguous_drop_20, type: contiguous_drop, severity: 0.20, split: seen}
+    - {name: random_drop_10, type: random_drop, severity: 0.10, split: unseen}
+    - {name: random_drop_50, type: random_drop, severity: 0.50, split: unseen}
+    - {name: contiguous_drop_10, type: contiguous_drop, severity: 0.10, split: unseen}
+    - {name: contiguous_drop_30, type: contiguous_drop, severity: 0.30, split: unseen}
+output_root: runs

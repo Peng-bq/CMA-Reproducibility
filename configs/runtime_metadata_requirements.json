@@ -1,0 +1,37 @@
+[
+  {
+    "relative_path": "final_evidence/jprs_revision/descriptor_binary_v1/descriptor_training_manifest.json",
+    "sha256": "dc1d1fc58a932bdb0703deb2b090df119acb09fdc1ccdc6e6a85418dbf750a84",
+    "availability": "PRIVATE_EXTERNAL_METADATA_BUNDLE"
+  },
+  {
+    "relative_path": "final_evidence/jprs_revision/gate_decomposition_v1/gate_decomposition_training_manifest.json",
+    "sha256": "b57a41caf2d01467e56063d0267b1ef7c94db91b1a4fa8b0d57b94869adc0aab",
+    "availability": "PRIVATE_EXTERNAL_METADATA_BUNDLE"
+  },
+  {
+    "relative_path": "final_evidence/realistic_degradation/realistic_degradation_protocol_manifest.json",
+    "sha256": "df03f3ec044ca2991788f57ab17f46afdaf86ea552ae3dca4345b550fb87350e",
+    "availability": "PRIVATE_EXTERNAL_METADATA_BUNDLE"
+  },
+  {
+    "relative_path": "reports/cross_backbone/spectralformer_b0_frozen_manifest.json",
+    "sha256": "7f0ba6aef10b30bc4ed9939aedc5615565df085830411af7457803dea9496569",
+    "availability": "PRIVATE_EXTERNAL_METADATA_BUNDLE"
+  },
+  {
+    "relative_path": "reports/cross_backbone/spectralformer_replication_manifest.json",
+    "sha256": "edec714d77cf94c4b633c0ea4354f2758ed1dfc330c3633e8c5c5ea9cae73781",
+    "availability": "PRIVATE_EXTERNAL_METADATA_BUNDLE"
+  },
+  {
+    "relative_path": "reports/cross_backbone/ssrn_formal_protocol_v1.json",
+    "sha256": "000e5b40a6531f917f8f23a3054ee3c3015af1392eaca33d3046a49e8326e785",
+    "availability": "PRIVATE_EXTERNAL_METADATA_BUNDLE"
+  },
+  {
+    "relative_path": "reports/cross_backbone/ssrn_training_frozen_manifest_v1.json",
+    "sha256": "4634243f8a7b3a1da6711adcdc9e9ea6d0740ec8cb05f9ecd764d0223967de95",
+    "availability": "PRIVATE_EXTERNAL_METADATA_BUNDLE"
+  }
+]

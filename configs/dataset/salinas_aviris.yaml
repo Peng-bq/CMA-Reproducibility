@@ -1,0 +1,9 @@
+name: salinas_aviris
+scene_id: Salinas
+sensor_id: AVIRIS-Classic
+directory: data/raw/salinas/prepared
+cube_file: Salinas_corrected.bsq
+cube_header: Salinas_corrected.hdr
+label_file: Salinas_gt.bsq
+label_header: Salinas_gt.hdr
+num_classes: 16

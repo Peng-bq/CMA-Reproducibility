@@ -1,0 +1,9 @@
+name: whu_hi_honghu
+scene_id: HongHu
+sensor_id: Headwall Nano-Hyperspec
+directory: data/raw/whu_hi/HongHu
+cube_file: WHU-Hi-HongHu.bsq
+cube_header: WHU-Hi-HongHu.hdr
+label_file: WHU-Hi-HongHu_gt.bsq
+label_header: WHU-Hi-HongHu_gt.hdr
+num_classes: 22

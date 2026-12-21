@@ -1,0 +1,30 @@
+final_method:
+  descriptor_indices_zero_based: [0, 2, 3]
+  binary_factor: "I[q > 0]"
+  residual_execution: "compute residual, multiply gate, add feature, original head"
+  initialization_seeds: [20260911, 20260912, 20260913]
+  scenes: [hanchuan, honghu, salinas]
+  folds_per_scene: 3
+  training_status: configs/protocols/training_status.csv
+  centermamba:
+    runner: scripts/descriptor_binary_final.py
+    controlled_mask_seeds: [927639112, 965152041, 1242469985, 174464845, 172390014]
+    patch: 11
+    features: 64
+  spectralformer:
+    runner: scripts/run_final_d3_cross_arch.py
+    controlled_mask: "one initialization-keyed realization per patch and condition"
+    patch: 11
+    features: 64
+  ssrn8:
+    runner: scripts/run_final_d3_cross_arch.py
+    controlled_mask: "one initialization-keyed realization per patch and condition"
+    patch: 7
+    features: 24
+archives:
+  final_D3: results/archived/
+  old_D8_gate_and_main_controls: "separate protocol archives; not final D3"
+  P0_B5_and_NewPaired: results/development/
+smoke:
+  protocol: SYNTHETIC_ENGINEERING_SMOKE_V1
+  results: results/smoke/
