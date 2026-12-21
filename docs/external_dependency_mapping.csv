@@ -1,0 +1,9 @@
+﻿component,audited_original_source,required_symbol_or_asset,candidate_external_integration,license_or_distribution_status,candidate_handling
+CenterMamba classifier,CenterMamba-main/code/CenterMamba.py; ss2d.py; csms6s.py,"CenterMamba, ss2d, selective-scan entry points",CMA_CENTERMAMBA_CODE points to external code directory,CenterMamba upstream notice/license pending,NOT_BUNDLED
+SpectralFormer source,third_party/IEEE_TGRS_SpectralFormer-main/vit_pytorch.py,ViT,CMA_SPECTRALFORMER_ROOT points to authorized source root,README declares GPLv3; complete source/license pending,NOT_BUNDLED
+SpectralFormer CUDA/framework deps,timm==0.9.16; torch==2.1.2; einops==0.7.0,CAF/ViT imports,requirements.txt / environment.yml,Independent dependency licenses apply,PACKAGE_REFERENCE_ONLY
+HIIL comparator,src/lambda_mamba/models/hiil.py; archived Keras port upstream in Stage 1.5 evidence,HIIL comparator loader,CMA_OPTIONAL_MODELS_DIR points to directory containing authorized hiil.py,Custom/source permission unresolved,NOT_BUNDLED
+selective_scan,CenterMamba extension paths code/core and code/oflex,selective_scan_cuda_core / selective_scan_cuda_oflex,Use only a separately authorized compatible install,Component licenses/notices incomplete,NOT_BUNDLED
+SSRN-8,src/lambda_mamba/models/ssrn_adapter.py,SSRN8Adapter,Included PyTorch adaptation,MIT at commit 94689c23b5400bfe61b928d9275a3fab31f90867; notice included,BUNDLED_NOTICE
+WHU-Hi and Salinas,configs/dataset/*.yaml; scripts/prepare_salinas_envi.py,ENVI scene reader / Salinas converter,User supplies authorized data paths,Data and mirror redistribution rights are independent/unverified,DATA_NOT_BUNDLED
+Frozen/adapter/checkpoint assets,configs/asset_requirements.json,B0/final checkpoints and sealed splits,User supplies authorized relative paths,Model/data rights not verified,WEIGHTS_SPLITS_NOT_BUNDLED

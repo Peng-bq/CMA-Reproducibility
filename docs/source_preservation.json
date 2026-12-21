@@ -1,0 +1,82 @@
+[
+  {
+    "source_relative_path": "scripts/descriptor_binary_final.py",
+    "object": "BinaryDescriptorAdapter",
+    "candidate_files": [
+      "cma/centermamba.py"
+    ],
+    "original_AST_sha256": "2afc7be3857c4992d67d299318071fc6e5db61468e87e264912c1cda674651e4",
+    "candidate_AST_sha256": "2afc7be3857c4992d67d299318071fc6e5db61468e87e264912c1cda674651e4",
+    "equivalent": true
+  },
+  {
+    "source_relative_path": "scripts/run_final_d3_cross_arch.py",
+    "object": "FinalD3BinaryAdapter",
+    "candidate_files": [
+      "cma/cross_arch.py"
+    ],
+    "original_AST_sha256": "81f94ca7c6d944e5a99e392ca83164bfd199e8517508e96aaa6bbcc6965f3d51",
+    "candidate_AST_sha256": "81f94ca7c6d944e5a99e392ca83164bfd199e8517508e96aaa6bbcc6965f3d51",
+    "equivalent": true
+  },
+  {
+    "source_relative_path": "src/lambda_mamba/models/conditional_missingness_adapter.py",
+    "object": "compute_missingness_descriptor",
+    "candidate_files": [
+      "src/lambda_mamba/models/conditional_missingness_adapter.py"
+    ],
+    "original_AST_sha256": "2ed395beb1c0fad84299759abf1d8d00976976987dc2f7c979e08ae6ffb23c10",
+    "candidate_AST_sha256": "2ed395beb1c0fad84299759abf1d8d00976976987dc2f7c979e08ae6ffb23c10",
+    "equivalent": true
+  },
+  {
+    "source_relative_path": "src/lambda_mamba/models/ssrn_adapter.py",
+    "object": "SSRN8Adapter",
+    "candidate_files": [
+      "src/lambda_mamba/models/ssrn_adapter.py"
+    ],
+    "original_AST_sha256": "2954f66017db1e911825da9f47fb3dc7411a80eab956672a2fb0b83527fd7df2",
+    "candidate_AST_sha256": "2954f66017db1e911825da9f47fb3dc7411a80eab956672a2fb0b83527fd7df2",
+    "equivalent": true
+  },
+  {
+    "source_relative_path": "src/lambda_mamba/data/envi_dataset.py",
+    "object": "compute_band_statistics",
+    "candidate_files": [
+      "src/lambda_mamba/data/envi_dataset.py"
+    ],
+    "original_AST_sha256": "753002fa98a8fa57bfcb4f1003cc95f3d63e4a9944931ff087e6f31e32eee870",
+    "candidate_AST_sha256": "753002fa98a8fa57bfcb4f1003cc95f3d63e4a9944931ff087e6f31e32eee870",
+    "equivalent": true
+  },
+  {
+    "source_relative_path": "src/lambda_mamba/data/envi_dataset.py",
+    "object": "HyperspectralPatchDataset",
+    "candidate_files": [
+      "src/lambda_mamba/data/envi_dataset.py"
+    ],
+    "original_AST_sha256": "130bee9f201f9f7b00518051d4e95dc40f60c85542a17655cdc32f439c5bac18",
+    "candidate_AST_sha256": "130bee9f201f9f7b00518051d4e95dc40f60c85542a17655cdc32f439c5bac18",
+    "equivalent": true
+  },
+  {
+    "source_relative_path": "src/lambda_mamba/data/corruptions.py",
+    "object": "FixedGridSpectralCorruptionDataset",
+    "candidate_files": [
+      "src/lambda_mamba/data/corruptions.py"
+    ],
+    "original_AST_sha256": "d5d48c55da96026c1e31be49001809048eb7d5b1de839dcb25b4dbdcabd057eb",
+    "candidate_AST_sha256": "d5d48c55da96026c1e31be49001809048eb7d5b1de839dcb25b4dbdcabd057eb",
+    "equivalent": true
+  },
+  {
+    "source_relative_path": "src/lambda_mamba/engine/metrics.py",
+    "object": "classification_metrics",
+    "candidate_files": [
+      "src/lambda_mamba/engine/metrics.py"
+    ],
+    "original_AST_sha256": "9f6c1630776f890ab242b75f2dbdffa6f46db457bec08759a33095144d3a26f6",
+    "candidate_AST_sha256": "9f6c1630776f890ab242b75f2dbdffa6f46db457bec08759a33095144d3a26f6",
+    "equivalent": true
+  }
+]

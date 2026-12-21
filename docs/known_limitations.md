@@ -1,0 +1,10 @@
+# Known operational and release limits
+
+- Real CenterMamba/SpectralFormer execution needs separately authorized upstream code. Full CUDA kernels and GPU behavior are not covered by the CPU smoke test. HIIL's implementation is omitted pending permission.
+- Data, split-coordinate arrays, caches and checkpoints are external. Seven core runtime manifests are listed; historical baseline/development runs require additional original artifacts. Archive CSV inspection and synthetic examples work independently of these assets.
+- Manuscript Table 3 reports a unified 4,800-update, lr 1e-3 setup. Current SF/SSRN final runners link 400 updates, with SSRN lr 3e-3. Their actual historical D3 optimizer counts remain NOT_VERIFIED. No history was guessed or replaced by a new training run.
+- CenterMamba's five controlled masks and SF/SSRN's single initialization-keyed mask, as well as their split identities, stay distinct. Held-out five-condition and three-family aggregates also stay distinct. Old main-comparison CMA rows refer to D8 learned gating; final D3 rows have separate provenance.
+- P0/B5 and NewPaired are development validation on exposed validation sets. NewPaired `[q,0,0]` conditioning is not the old Gate ablation `g=q`. They are not added to the formal three-scene test matrix.
+- Historical code/hash seals and dynamic recovery/guard dependencies are preserved, not bypassed. Integration-file path changes can prevent a historical seal from validating until its corresponding original artifact is available. The NewPaired original execution guard remains; Stage 2 introduced no new research acceptance criteria.
+- Same-evaluation clean equality records, synthetic smoke equality and the historical cross-run frozen-parity outcome are distinct records. No clean tolerance or old assertion was changed. Synthetic results are not evidence of newly reproduced manuscript accuracy.
+- The code candidate is prepared locally. Author licensing, GPLv3 obligations and permissions for results/assets remain release decisions. No remote repository or public upload was created.
